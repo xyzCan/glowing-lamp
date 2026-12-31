@@ -1,0 +1,2 @@
+# glowing-lamp
+Yapay zeka
